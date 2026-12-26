@@ -1,6 +1,6 @@
 <p align="center">
-<img src="./hero.svg" alt="Dwi Agus Kurniawan, Information Systems Student" width="66%">
-<img src="./focus.svg" alt="Focus: data science, machine learning, web apps" width="31.1%">
+<picture><img src="./hero.svg" alt="Dwi Agus Kurniawan, Information Systems Student" width="66%"></picture>
+<picture><img src="./focus.svg" alt="Focus: data science, machine learning, web apps" width="31.1%"></picture>
 </p>
 <p align="center">
 <a href="https://github.com/awan68-rgb/mbg-insight"><img src="./mbg.svg" alt="MBG Insight" width="48.6%"></a>
@@ -12,5 +12,5 @@
 </p>
 <p align="center">
 <a href="https://github.com/awan68-rgb/titanic-competition"><img src="./titanic.svg" alt="Titanic" width="48.6%"></a>
-<img src="./tools.svg" alt="Tools: Python, Streamlit, Java, Flask, Oracle SQL" width="48.6%">
+<picture><img src="./tools.svg" alt="Tools: Python, Streamlit, Java, Flask, Oracle SQL" width="48.6%"></picture>
 </p>
