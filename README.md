@@ -11,6 +11,6 @@
 <a href="https://github.com/awan68-rgb/vela_wellbeing"><img src="./vela.svg" alt="Vela Wellbeing" width="48.6%"></a>
 </p>
 <p align="center">
-<a href="https://github.com/awan68-rgb/titanic-competition"><img src="./titanic.svg" alt="Titanic" width="48.6%"></a>
+<a href="https://github.com/awan68-rgb/wine-predict"><img src="./terroir.svg" alt="Terroir" width="48.6%"></a>
 <picture><img src="./tools.svg" alt="Tools: Python, Streamlit, Java, Flask, Oracle SQL" width="48.6%"></picture>
 </p>
